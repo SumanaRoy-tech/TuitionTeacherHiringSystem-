@@ -1,6 +1,7 @@
 # Office documents / local reports
 *.docx
 *.pptx
+*.xlsx
 *.pdf
 
 # OS & editor files
