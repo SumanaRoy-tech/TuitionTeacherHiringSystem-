@@ -1,0 +1,10 @@
+# Office documents / local reports
+*.docx
+*.pptx
+*.pdf
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
